@@ -1,0 +1,7 @@
+{
+  "orderId": "order-1001",
+  "customerId": "customer-001",
+  "currency": "INR",
+  "value": 158200,
+  "status": "READY_FOR_TRANSFER"
+}
