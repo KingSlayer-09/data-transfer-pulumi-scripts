@@ -1,8 +1,0 @@
-config:
-  aws:region: ap-south-1
-  data-transfer-hub:amiId: ami-0f58b397bc5c1f2e8
-  data-transfer-hub:alertEmail: alerts@example.com
-  data-transfer-hub:createSecret: true
-  data-transfer-hub:schedulerExpression: rate(1 hour)
-  data-transfer-hub:workerInstanceType: t3.medium
-  data-transfer-hub:workerMaxSize: 2

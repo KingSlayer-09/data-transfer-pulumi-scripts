@@ -1,4 +1,0 @@
-name: data-transfer-hub
-runtime:
-  name: python
-description: AWS Data Transfer Hub - S3 to S3 transfer pipeline
